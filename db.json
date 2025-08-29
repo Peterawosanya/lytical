@@ -1,0 +1,19 @@
+{
+  "departments": [
+    {
+      "id": 1,
+      "name": "Engineering",
+      "description": "Handles all product development and technical operations."
+    },
+    {
+      "id": 2,
+      "name": "Marketing",
+      "description": "Responsible for market research and advertising."
+    },
+    {
+      "id": 3,
+      "name": "Product",
+      "description": "Manages product strategy and roadmap."
+    }
+  ]
+}
